@@ -13,8 +13,8 @@ from datetime import datetime
 # 🔑 TES CLÉS API BINANCE TESTNET
 #    Remplace par tes vraies clés !
 # ───────────────────────────────────────
-API_KEY    = "TESTNET_API_KEY"
-API_SECRET = "TESTNET_API_SECRET"
+API_KEY    = os.environ.get("API_KEY")
+API_SECRET = os.environ.get("API_SECRET")
 
 # ───────────────────────────────────────
 # ⚙️ CONFIGURATION
